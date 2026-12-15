@@ -1,6 +1,6 @@
 # Osprey
 
-A free, all-around lossless compressor and archiver for 64-bit Windows, with a WinZip 8-style Windows program,
+A free, all-around lossless compressor and archiver for 64-bit Windows, with a classic late 90's style Windows program,
 AES-256 passwords, an MD5 for every file, recovery records that can repair a damaged archive, and self-extracting
 archives. It also opens .zip, .7z, .rar, .tar and .arj archives (read-only) and converts them to its own `.osz`
 format.
