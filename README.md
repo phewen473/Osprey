@@ -1,6 +1,6 @@
 # Osprey
 
-A free, all-around lossless compressor and archiver for 64-bit Windows, with a classic late 90's style Windows program,
+A free, all-around lossless compressor and archiver for 64-bit Windows and Linux, with a classic late 90's style Windows program,
 AES-256 passwords, an MD5 for every file, recovery records that can repair a damaged archive, and self-extracting
 archives. It also opens .zip, .7z, .rar, .tar and .arj archives (read-only) and converts them to its own `.osz`
 format.
@@ -9,6 +9,13 @@ format.
 `C:\Program Files\Osprey` (or a folder you choose), so Windows asks for administrator rights. 64-bit Windows 10 or 11.
 The setup program is not code-signed, so Windows SmartScreen may warn the first time you run it
 ("More info" > "Run anyway").
+
+**Linux:** from 1.0.1 each release also has the `osprey` command for Linux, as `Osprey-vX.Y.Z-linux-x64.tar.gz`
+(x86-64 PCs and servers) and `Osprey-vX.Y.Z-linux-arm64.tar.gz` (arm64, such as a Raspberry Pi 4 or 5 on a 64-bit
+system). Each is one self-contained, statically linked program that needs no libraries: unpack it and copy `osprey`
+somewhere on your PATH (its README.txt shows how). It has the same commands as on Windows and reads and writes the
+same `.osz` archives; the windows and menus, automatic updates and self-extracting `.exe` files are Windows only.
+Check a Linux download with `sha256sum -c Osprey-vX.Y.Z-linux-x64.tar.gz.sha256`.
 
 This repository holds the releases only; the source code is not published.
 
@@ -48,8 +55,9 @@ To check a download yourself with an installed Osprey: `osprey vu Osprey-vX.Y.Z-
 
 Version 1.0.0 has no updater: install 1.0.1 or later over it once by hand.
 
-## Licence
+## License
 
 Osprey is free to use and to pass on - see [LICENSE](LICENSE). It includes zstd, LZ4, xxHash, MD5, libsodium,
 libarchive, zlib, bzip2, xz and PEGP's signature-checking code (with Monocypher, mlkem-native, mldsa-native,
-slhdsa-c and OpenSSL's curve448 code); their licences are installed with Osprey in its `licenses` folder.
+slhdsa-c and OpenSSL's curve448 code); their licenses are installed with Osprey in its `licenses` folder (on Linux, in the archive's `licenses`
+folder).
